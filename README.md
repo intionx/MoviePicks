@@ -1,12 +1,45 @@
-# React + Vite
+# MoviePicks
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎬 MoviePicks
 
-Currently, two official plugins are available:
+**MoviePicks** is a web app that lets you explore movies, search by title, and curate your own list of favorites — all powered by [The Movie Database (TMDB)](https://www.themoviedb.org/) API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
+- 🔍 Search movies by title  
+- 🎞️ Browse trending and popular movies  
+- ❤️ Add or remove movies from your favorites list  
+- 📄 Dedicated Favorites page to view all saved movies  
+- 💾 Favorites stored locally using `localStorage`  
+- 📱 Fully responsive design  
 
-If you are developing a production application, we recommend using TypeScript and enable type-aware lint rules. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🧠 Purpose
+This project was built as a **personal learning project** to practice:
+- Frontend development with React and Vite  
+- Working with third-party APIs (TMDB REST API)  
+- Managing client-side state without external libraries  
+- Handling local data persistence using `localStorage`
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React, Vite  
+- **Languages:** JavaScript, HTML, CSS  
+- **API:** [TMDB REST API](https://developer.themoviedb.org/)  
+- **Storage:** Browser `localStorage`
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+   git clone https://github.com/yourusername/moviepicks.git
+
+2. cd moviepicks
+3. npm install
+4. npm run dev
+   
+
